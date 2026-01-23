@@ -104,7 +104,7 @@ install_gcloud() {
   curl -sSL https://sdk.cloud.google.com | bash -s -- --disable-prompts --install-dir=/usr/local
 
   # Install additional components
-  run_with_sudo "$GCLOUD_DIR/bin/gcloud" components install beta gke-gcloud-auth-plugin --quiet
+  run_with_sudo "$GCLOUD_DIR/bin/gcloud" components install gke-gcloud-auth-plugin --quiet
 
   # Create symlinks in /usr/local/bin for system-wide access
   run_with_sudo ln -sf "$GCLOUD_DIR/bin/gcloud" /usr/local/bin/gcloud
